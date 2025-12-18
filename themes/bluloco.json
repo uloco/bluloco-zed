@@ -30,9 +30,9 @@
         "ghost_element.selected": "#3a3e68",
         "ghost_element.disabled": null,
         "text": "#abb2bf",
-        "text.muted": "#636d83",
-        "text.placeholder": "#636d83",
-        "text.disabled": "#636d8399",
+        "text.muted": "#838b9c",
+        "text.placeholder": "#838b9c",
+        "text.disabled": "#838b9c99",
         "text.accent": "#3691ff",
         "icon": "#abb2bf",
         "icon.muted": null,
@@ -134,7 +134,7 @@
         "hint": "#4F5768",
         "hint.background": null,
         "hint.border": null,
-        "ignored": "#71798a",
+        "ignored": "#4b4f55",
         "ignored.background": null,
         "ignored.border": null,
         "info": "#3691ff",
@@ -406,9 +406,9 @@
         "ghost_element.selected": "#3a3e68",
         "ghost_element.disabled": null,
         "text": "#abb2bf",
-        "text.muted": "#636d83",
-        "text.placeholder": "#636d83",
-        "text.disabled": "#636d8399",
+        "text.muted": "#838b9c",
+        "text.placeholder": "#838b9c",
+        "text.disabled": "#838b9c99",
         "text.accent": "#3691ff",
         "icon": "#abb2bf",
         "icon.muted": null,
@@ -510,7 +510,7 @@
         "hint": "#4F5768",
         "hint.background": null,
         "hint.border": null,
-        "ignored": "#71798a",
+        "ignored": "#4b4f55",
         "ignored.background": null,
         "ignored.border": null,
         "info": "#3691ff",
@@ -1123,7 +1123,7 @@
             "font_weight": null
           },
           "variable.special": {
-            "color":  "#40B8C5",
+            "color": "#40B8C5",
             "background_color": null,
             "font_style": null,
             "font_weight": null
@@ -1499,7 +1499,7 @@
             "font_weight": null
           },
           "variable.special": {
-            "color":  "#40B8C5",
+            "color": "#40B8C5",
             "background_color": null,
             "font_style": null,
             "font_weight": null
@@ -1509,4 +1509,3 @@
     }
   ]
 }
-
